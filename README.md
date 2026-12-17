@@ -4,7 +4,7 @@ A reproducible Python toolkit for processing, analyzing, and visualizing experim
 
 ## Scope
 
-This starter repository contains workflows for:
+This starter test repository contains workflows for:
 
 - UV-Vis spectroscopy: baseline correction, peak detection, and Beer-Lambert calibration.
 - FTIR spectroscopy: spectral visualization and peak detection.
