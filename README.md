@@ -92,5 +92,6 @@ Record instrument settings, sample preparation, units, preprocessing choices, an
 ## Author
 
 **Md Anisul Islam**  
-Applied Chemistry and Chemical Engineering  
-Research interests: heterogeneous catalysis, materials characterization, adsorption, and environmental remediation.
+Research Fellow
+Bangladesh Forest Research Institute
+Chittagong 4211, Bangladesh
