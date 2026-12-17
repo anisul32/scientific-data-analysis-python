@@ -92,6 +92,3 @@ Record instrument settings, sample preparation, units, preprocessing choices, an
 ## Author
 
 **Md Anisul Islam**  
-Research Fellow
-Bangladesh Forest Research Institute
-Chittagong 4211, Bangladesh
