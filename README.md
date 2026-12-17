@@ -93,5 +93,5 @@ Record instrument settings, sample preparation, units, preprocessing choices, an
 
 **Md Anisul Islam**  
 Research Fellow
-/Bangladesh Forest Research Institute
-/Chittagong 4211, Bangladesh
+Bangladesh Forest Research Institute
+Chittagong 4211, Bangladesh
